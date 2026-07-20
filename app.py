@@ -55,7 +55,6 @@ def get_equipment(equipment_id):
             return item
     return None
 
-
 # ---------------------------------------------------------------------------
 # Booking logic
 # ---------------------------------------------------------------------------
@@ -64,14 +63,23 @@ def parse_date(value):
     return date.fromisoformat(value)
 
 
+#1 end date is included for the operations
 def rental_days(from_date, to_date):
     """Number of days this rental covers (see business rules above).
 
     TODO (Task 1): implement.
     """
-    raise NotImplementedError
+    #       july 25 -  july - 20
+    return (to_date - from_date).days + 1
+    """           5 - 20
+        days = means days between to_date and from_date = 4
+        business rules should cover first and last day means we should add + 1
+        
+        rental days = 5
+    """
+ 
 
-
+#2
 def dates_overlap(start_a, end_a, start_b, end_b):
     """True if date range A conflicts with date range B (see the
     same-day-turnover rule above).
@@ -81,6 +89,8 @@ def dates_overlap(start_a, end_a, start_b, end_b):
     raise NotImplementedError
 
 
+
+#3 
 def find_conflicting_booking(equipment_id, from_date, to_date, bookings):
     """Return an existing, non-cancelled booking for this equipment that
     conflicts with the given dates, or None.
@@ -90,13 +100,20 @@ def find_conflicting_booking(equipment_id, from_date, to_date, bookings):
     raise NotImplementedError
 
 
+
+
+#4
 def calculate_total(daily_rate, days):
     """Total price for a rental of this many days (see the long-rental
     discount rule above).
 
     TODO (Task 2): implement.
     """
+
     raise NotImplementedError
+
+
+
 
 
 # ---------------------------------------------------------------------------

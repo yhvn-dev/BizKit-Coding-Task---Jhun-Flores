@@ -17,6 +17,7 @@
   </style>
 </head>
 <body>
+
   <h1>Book Equipment</h1>
 
   <label for="equipment">Equipment</label>
@@ -80,7 +81,7 @@
         return;
       }
       const total = equipment.daily_rate * days;
-      totalEl.textContent = `Total: PHP ${total.toFixed(2)} (${days} day${days > 1 ? "s" : ""})`;
+      totalEl.textContent = `Total: PzHP ${total.toFixed(2)} (${days} day${days > 1 ? "s" : ""})`;
     }
 
     async function createBooking() {
@@ -117,5 +118,6 @@
 
     loadEquipment();
   </script>
+  
 </body>
 </html>
