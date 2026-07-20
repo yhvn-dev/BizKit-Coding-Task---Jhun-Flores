@@ -84,9 +84,37 @@ def dates_overlap(start_a, end_a, start_b, end_b):
     """True if date range A conflicts with date range B (see the
     same-day-turnover rule above).
 
+    #cases that w/out have overlap ------
+    case 1:
+    book1: start july 20 | end july 25
+
+    case 2:
+    book2: start august 1 | end august 5
+  
+  
+    #cases with an overlap: -----------
+    case 1: 
+    book1: start july 20 | end at july 15
+    case 2:
+    book2: start july 24 | end at july 28
+    case 3:
+    book3: start july 26 | end at july 31
+    case 3:
+    book3: start july 26 | end at july 28
+     
+
     TODO (Task 1): implement.
     """
-    raise NotImplementedError
+    return start_a < end_b and start_b < end_a
+    #    july 20  july 30  | july 25  < july 25
+    #    a -  new booking
+    #    b - existing booking
+    #    this return boolean to check users current booking to exsiting booking
+    #    both of the comparison must be true if not means there no overlap
+    """"  existing booking start july 25 | end at july 30 """
+
+    # in order to follow the business rules, let say
+    # old book end at july and 25 and new book end july 25 === false, meeting the business rules
 
 
 
@@ -98,8 +126,6 @@ def find_conflicting_booking(equipment_id, from_date, to_date, bookings):
     TODO (Task 1): implement.
     """
     raise NotImplementedError
-
-
 
 
 #4
