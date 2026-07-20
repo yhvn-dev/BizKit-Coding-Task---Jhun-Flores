@@ -122,11 +122,11 @@ def dates_overlap(start_a, end_a, start_b, end_b):
 def find_conflicting_booking(equipment_id, from_date, to_date, bookings):
     """Return an existing, non-cancelled booking for this equipment that
     conflicts with the given dates, or None.
-
+    
     TODO (Task 1): implement.
     """
-    raise NotImplementedError
 
+    raise NotImplementedError
 
 #4
 def calculate_total(daily_rate, days):
@@ -135,8 +135,12 @@ def calculate_total(daily_rate, days):
 
     TODO (Task 2): implement.
     """
+    total = daily_rate * days
+    ''' each day day increase the daily rate value and if days is 7 or more we will deduct 10% to the total price'''
+    if(days >= 7):
+        total *= 0.90
+    return total
 
-    raise NotImplementedError
 
 
 
