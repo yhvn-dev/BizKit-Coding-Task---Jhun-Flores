@@ -126,7 +126,23 @@ def find_conflicting_booking(equipment_id, from_date, to_date, bookings):
     TODO (Task 1): implement.
     """
 
-    raise NotImplementedError
+    for books in bookings:
+        if(books["equipment_id"] != equipment_id):
+            continue
+
+        # if it is not the equipment that were are not finding conflict on it
+        if(books["status"] == "canceled"):
+            continue
+        # if it is cancelled then we are not finding conflict on it
+
+        existing_from = parse_date(books["from_date"])
+        existing_to = parse_date(books["to_date"])
+
+        if(dates_overlap(from_date,to_date,existing_from,existing_to)):
+            return bookings
+
+    return None
+
 
 #4
 def calculate_total(daily_rate, days):
