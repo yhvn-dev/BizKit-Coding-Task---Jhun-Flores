@@ -182,7 +182,9 @@ def index():
 
 @app.route("/api/equipment")
 def list_equipment():
-    return jsonify(EQUIPMENT)
+    # hide equipment that is under maintenance to the dropdown
+    bookable = [item for item in EQUIPMENT if item["status"] != "maintenance"]
+    return jsonify(bookable)
 
 
 @app.route("/api/bookings")
@@ -199,6 +201,10 @@ def availability():
     available = []
     for item in EQUIPMENT:
 
+        # if equipment status is maintenance stop checking its conflict   
+        if (item["status"] == "maintenance"):
+            continue
+        
 
         conflict = find_conflicting_booking(item["id"], from_date, to_date, bookings)
         if conflict is None:
