@@ -32,6 +32,8 @@ EQUIPMENT = [
     {"id": 2, "name": "Cordless Drill",     "daily_rate": 480.0,  "status": "available"},
     {"id": 3, "name": "HD Projector",       "daily_rate": 900.0, "status": "maintenance"},
     {"id": 4, "name": "PA Speaker System",  "daily_rate": 1800.0, "status": "available"},
+    {"id": 5, "name": "AULA F75 Keyboard",  "daily_rate": 2000.0, "status": "cancelled"},
+    {"id": 6, "name": "INPLAY Keyboard",  "daily_rate": 500.0, "status": "available"},
 ]
 
 BOOKINGS_FILE = "bookings.json"
@@ -40,6 +42,7 @@ BOOKINGS_FILE = "bookings.json"
 def load_bookings():
     if os.path.exists(BOOKINGS_FILE):
         with open(BOOKINGS_FILE) as f:
+
             return json.load(f)
     return []
 
@@ -131,7 +134,7 @@ def find_conflicting_booking(equipment_id, from_date, to_date, bookings):
             continue
 
         # if it is not the equipment that were are not finding conflict on it
-        if(books["status"] == "canceled"):
+        if(books["status"] == "cancelled"):
             continue
         # if it is cancelled then we are not finding conflict on it
 
@@ -139,7 +142,8 @@ def find_conflicting_booking(equipment_id, from_date, to_date, bookings):
         existing_to = parse_date(books["to_date"])
 
         if(dates_overlap(from_date,to_date,existing_from,existing_to)):
-            return bookings
+            return books
+        # if may nag ooverlap it rereturn nya ung book nanag ooverlap dun sa existing bookings
 
     return None
 
@@ -151,15 +155,20 @@ def calculate_total(daily_rate, days):
 
     TODO (Task 2): implement.
     """
+    discount = 0.90
+    discount_percent = 1 - discount
+    
     total = daily_rate * days
     ''' each day day increase the daily rate value and if days is 7 or more we will deduct 10% to the total price'''
     if(days >= 7):
-        total *= 0.90
+        total *= 0.90   
+        
+    print(discount_percent)
     return total
 
 
 
-
+  
 
 
 # ---------------------------------------------------------------------------
@@ -189,10 +198,13 @@ def availability():
 
     available = []
     for item in EQUIPMENT:
+
+
         conflict = find_conflicting_booking(item["id"], from_date, to_date, bookings)
         if conflict is None:
             available.append(item)
     return jsonify(available)
+
 
 
 @app.route("/api/bookings", methods=["POST"])
@@ -202,6 +214,11 @@ def create_booking():
     equipment = get_equipment(data.get("equipment_id"))
     if equipment is None:
         return jsonify({"error": "Unknown equipment"}), 400
+    
+    # added this to prevent booking of maintenance equipment
+    if equipment["status"] == "maintenance":
+        return jsonify({"error": f"{equipment['name']} is under maintenance"}),400
+    
 
     from_date = parse_date(data["from_date"])
     to_date = parse_date(data["to_date"])

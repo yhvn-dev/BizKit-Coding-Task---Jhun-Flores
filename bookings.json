@@ -38,5 +38,215 @@
     "to_date": "2026-07-31",
     "total": 6000.0,
     "status": "confirmed"
+  },
+  {
+    "id": 5,
+    "equipment_id": 4,
+    "equipment_name": "PA Speaker System",
+    "customer": "jhun",
+    "from_date": "2026-07-01",
+    "to_date": "2026-07-05",
+    "total": 9000.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 6,
+    "equipment_id": 4,
+    "equipment_name": "PA Speaker System",
+    "customer": "jhun",
+    "from_date": "2026-07-06",
+    "to_date": "2026-07-10",
+    "total": 9000.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 7,
+    "equipment_id": 4,
+    "equipment_name": "PA Speaker System",
+    "customer": "jhun",
+    "from_date": "2026-07-10",
+    "to_date": "2026-07-16",
+    "total": 11340.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 8,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "jhun",
+    "from_date": "2026-07-10",
+    "to_date": "2026-07-16",
+    "total": 5670.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 9,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 10,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 11,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 12,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 13,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 14,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 15,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 16,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 17,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 18,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 19,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 20,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 21,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 22,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 23,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 24,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-21",
+    "total": 900.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 25,
+    "equipment_id": 3,
+    "equipment_name": "HD Projector",
+    "customer": "dsaad",
+    "from_date": "2026-07-21",
+    "to_date": "2026-07-24",
+    "total": 3600.0,
+    "status": "confirmed"
   }
 ]
